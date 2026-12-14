@@ -133,7 +133,7 @@ export default function AuthForm({ isAdminGate = false, currentUser = null }) {
             id="auth-identifier"
             type={!isAdminGate && mode === 'register' ? 'email' : 'text'}
             className="form-input"
-            placeholder={isAdminGate ? 'admin' : 'admin or you@example.com'}
+            placeholder={isAdminGate ? 'admin@fib-it.ae' : 'admin@fib-it.ae or you@example.com'}
             value={identifier}
             onChange={(e) => setIdentifier(e.target.value)}
             required
@@ -180,7 +180,7 @@ export default function AuthForm({ isAdminGate = false, currentUser = null }) {
         <strong style={{ color: 'var(--color-primary)', display: 'block', marginBottom: '0.2rem' }}>
           Admin Credentials (.env):
         </strong>
-        Username: <code>admin</code> &bull; Password: configured via <code>ADMIN_PASSWORD</code> in <code>.env</code>
+        Email: <code>admin@fib-it.ae</code> &bull; Password: configured via <code>ADMIN_PASSWORD</code> in <code>.env</code>
       </div>
     </div>
   );

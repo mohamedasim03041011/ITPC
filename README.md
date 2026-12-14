@@ -34,14 +34,14 @@ Full-stack Next.js 15 application backed by local SQLite (`website.db`) so every
 Default administrator credentials are configured in `.env`:
 
 - **URL:** `http://localhost:3000/admin`
-- **Username:** `admin`
+- **Username / Email:** `admin@fib-it.ae`
 - **Password:** `ITPC 2026`
 
 Change `ADMIN_USERNAME`, `ADMIN_PASSWORD`, or `SESSION_SECRET` in `.env` at any time and restart the server to update login credentials.
 
 ## Database & Uploads
 
-- **SQLite Database (`website.db`):** Automatically initialized and seeded on first startup using Node's built-in `node:sqlite` (`lib/db.js`). Existing records from `data/itpc.db` are migrated automatically on creation.
+- **SQLite Database (`website.db`):** Automatically initialized and seeded on first startup using Node's built-in `node:sqlite` (`lib/db.js`).
 - **Image Uploads (`public/uploads/`):** Images uploaded through `/admin` are stored locally inside `public/uploads/` and served at `/uploads/<filename>`.
 
 ## Admin Capabilities
@@ -55,7 +55,7 @@ Change `ADMIN_USERNAME`, `ADMIN_PASSWORD`, or `SESSION_SECRET` in `.env` at any 
 This project supports **both** local SQLite (`website.db`) and Netlify serverless cloud infrastructure (`@netlify/database` Postgres + `@netlify/blobs`):
 
 1. **Netlify Environment Variables** (Site Configuration → Environment variables, scoped to **Builds** and **Functions**):
-   - `ADMIN_USERNAME` = `admin`
+   - `ADMIN_USERNAME` = `admin@fib-it.ae`
    - `ADMIN_PASSWORD` = `ITPC 2026`
    - `SESSION_SECRET` = any random secret string
 2. **Database & Storage:**

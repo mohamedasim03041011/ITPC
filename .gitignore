@@ -29,8 +29,6 @@ next-env.d.ts
 /website.db
 /website.db-shm
 /website.db-wal
-/data/*.db*
-/submissions.json
 /public/uploads/*
 !/public/uploads/.gitkeep
 
